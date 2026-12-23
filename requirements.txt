@@ -1,0 +1,47 @@
+# ==================================
+# Frontend
+# ==================================
+streamlit
+
+# ==================================
+# Environment variables
+# ==================================
+python-dotenv
+
+# ==================================
+# Google Gemini
+# ==================================
+google-genai
+langchain-google-genai
+
+# ==================================
+# LangChain framework
+# ==================================
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+# ==================================
+# PDF document loading
+# ==================================
+pypdf
+
+# ==================================
+# Hugging Face embeddings
+# ==================================
+langchain-huggingface
+sentence-transformers
+
+# ==================================
+# Vector database
+# ==================================
+chromadb
+langchain-chroma
+
+# ==================================
+# Data processing
+# ==================================
+pandas
+numpy
+requests
